@@ -99,11 +99,11 @@ describe('mandatory V4 lifecycle restoration', () => {
   })
 
   it('releases unsettled calls at a closing boundary and refuses their later results', () => {
-    expect(reopen([...begin(), assistant(), toolCall(), ...end()]).messages.map(message => message.role)).toEqual(['assistant'])
-    expect(reopen([...begin(), assistant(), ...end()]).messages.map(message => message.role)).toEqual(['assistant'])
+    expect(reopen(ctx, [...begin(), assistant(), toolCall(), ...end()]).messages.map(message => message.role)).toEqual(['assistant'])
+    expect(reopen(ctx, [...begin(), assistant(), ...end()]).messages.map(message => message.role)).toEqual(['assistant'])
     const nextStep = [row('turn/start', { turn: 2 }), row('step/start', { turn: 2, step: 1 })]
     const reopened = [...begin(), assistant(), toolCall(), ...end(), ...nextStep]
-    expect(() => reopen([...reopened, { ...result(), data: { ...result().data, turn: 2, step: 1 } }])).toThrow()
+    expect(() => reopen(ctx, [...reopened, { ...result(), data: { ...result().data, turn: 2, step: 1 } }])).toThrow()
   })
 
   it('accepts exact not-started repairs with preserved historical identity suffixes', () => {
