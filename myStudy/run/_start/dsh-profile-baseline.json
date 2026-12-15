@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T01:36:03.378Z",
+  "updatedAt": "2026-12-15T01:50:42.418Z",
   "updatedBy": "DESKTOP-MM0RG6P",
   "globalPatch": [
     {
@@ -30,34 +30,35 @@
       "dependencies": {
         "@deepseek-ai/dsh-subagent-claude-code": "link:${DSH_REPO}/packages/subagent/subagent-claude-code",
         "@deepseek-ai/dsh-subagent-codex": "link:${DSH_REPO}/packages/subagent/subagent-codex",
-        "@michengai/dsh-pua": "1.0.8",
-        "@michengai/dsh-skills-manager": "1.3.1",
+        "@michengai/dsh-pua": "1.0.19",
+        "@michengai/dsh-skills-manager": "1.5.11",
         "deepseek-harness-wallet": "^0.3.13",
-        "dsh-mobile-use": "1.4.40",
-        "dsh-pet": "0.4.9",
-        "dsh-profile-stats": "2.4.15",
+        "dsh-mobile-use": "1.4.43",
+        "dsh-pet": "0.4.14",
+        "dsh-profile-stats": "2.4.22",
         "dsh-whale-widget": "^0.4.2",
-        "dshmarket": "1.73.16",
+        "dshmarket": "1.88.1",
         "@deepseek-ai/dsh-storage": "0.2.2-rc.1",
         "@deepseek-ai/dsh-storage-domain": "0.2.2-rc.1",
-        "@michengai/dsh-agency-agents": "1.4.1",
-        "@michengai/dsh-archive-manager": "1.2.8",
-        "@michengai/dsh-automation": "^1.0.20",
-        "@michengai/dsh-btw": "1.3.5",
-        "@michengai/dsh-code-review": "1.0.8",
-        "@michengai/dsh-codex-pet": "1.0.13",
-        "@michengai/dsh-codex-ui": "2.0.19",
-        "@michengai/dsh-im-connect": "1.0.30",
-        "@michengai/dsh-simplify": "1.0.7",
-        "@tencent-connect/dsh-qqbot": "^0.5.5",
+        "@michengai/dsh-agency-agents": "1.4.8",
+        "@michengai/dsh-archive-manager": "1.8.2",
+        "@michengai/dsh-automation": "^1.1.7",
+        "@michengai/dsh-btw": "1.4.7",
+        "@michengai/dsh-code-review": "1.0.20",
+        "@michengai/dsh-codex-pet": "1.1.6",
+        "@michengai/dsh-codex-ui": "2.4.21",
+        "@michengai/dsh-im-connect": "1.0.62",
+        "@michengai/dsh-simplify": "1.0.17",
+        "@tencent-connect/dsh-qqbot": "^0.5.6",
         "deepseek-harness-hello-kitty-suite": "github:Angel2518975237/deepseek-harness-hello-kitty-suite",
-        "dsh-marktext": "0.1.13",
+        "dsh-marktext": "0.1.18",
         "dsh-reading-collection": "github:zzh-github/dsh-plugin-sparknote",
         "dsh-startup-screen": "github:6shenhonghong9/dsh-startup-screen",
-        "dsh-better-sidebar": "^0.30.1",
-        "dsh-island": "^0.6.2",
-        "dsh-purge-community": "https://github.com/kingcharleslzy-ai/dsh-purge/releases/download/v1.6.93/dsh-purge-community-1.6.93.tgz",
-        "dsh-deepread": "1.0.1"
+        "dsh-better-sidebar": "0.35.1",
+        "dsh-island": "^0.6.5",
+        "dsh-purge-community": "https://github.com/kingcharleslzy-ai/dsh-purge/releases/download/v1.7.33/dsh-purge-community.tgz",
+        "dsh-deepread": "1.0.1",
+        "@model-go/dsh-modelgo-provider": "0.3.2"
       },
       "bundles": [
         "@deepseek-ai/dsh-base",
@@ -99,7 +100,11 @@
         "dsh-deepread",
         "@deepseek-ai/dsh-cua-bundle",
         "@deepseek-ai/dsh-deepseek-chat-import",
-        "@deepseek-ai/dsh-timeline"
+        "@deepseek-ai/dsh-timeline",
+        "@deepseek-ai/dsh-read-aloud-bundle",
+        "@deepseek-ai/dsh-client-ui-connectors",
+        "@deepseek-ai/dsh-session-auto-resume",
+        "@model-go/dsh-modelgo-provider"
       ],
       "workspace": {
         "allowBuilds": {
@@ -107,7 +112,8 @@
           "dshmarket@https://github.com/dsh-market/dsh-market.git": true,
           "protobufjs": false,
           "koffi": false,
-          "dshmarket@https://codeload.github.com/zzh-github/dsh-plugin-sparknote/tar.gz/001dd7fd97591bae93aafcdd72792dc018b3a2ae": true
+          "dshmarket@https://codeload.github.com/zzh-github/dsh-plugin-sparknote/tar.gz/001dd7fd97591bae93aafcdd72792dc018b3a2ae": true,
+          "dshmarket@https://codeload.github.com/Angel2518975237/deepseek-harness-hello-kitty-suite/tar.gz/06761366d38b7e4287d6d19ed26da173d280deef": true
         },
         "minimumReleaseAgeExclude": [
           "dsh-whale-widget@0.3.2",
@@ -174,7 +180,11 @@
           "@michengai/dsh-agency-agents@1.2.14 || 1.2.27 || 1.2.31",
           "dsh-better-sidebar@0.32.1",
           "@michengai/dsh-agency-agents@1.2.14 || 1.2.27 || 1.2.31 || 1.3.1",
-          "@michengai/dsh-agency-agents@1.2.14 || 1.2.27 || 1.2.31 || 1.3.1 || 1.4.1"
+          "@michengai/dsh-agency-agents@1.2.14 || 1.2.27 || 1.2.31 || 1.3.1 || 1.4.1",
+          "@michengai/dsh-archive-manager@1.0.7 || 1.1.14 || 1.3.0 || 1.3.5 || 1.8.2",
+          "dshmarket@1.69.0 || 1.70.1 || 1.73.5 || 1.73.15 || 1.73.16 || 1.88.1",
+          "@michengai/dsh-agency-agents@1.2.14 || 1.2.27 || 1.2.31 || 1.3.1 || 1.4.1 || 1.4.8",
+          "dsh-better-sidebar@0.32.1 || 0.35.1"
         ],
         "overrides": {
           "@deepseek-ai/dsh-storage-domain": "0.2.2-rc.1",
@@ -428,16 +438,16 @@
     },
     "desktop": {
       "dependencies": {
-        "@michengai/dsh-automation": "1.1.3",
-        "@michengai/dsh-im-connect": "^1.0.57",
-        "@michengai/dsh-pua": "^1.0.15",
+        "@michengai/dsh-automation": "1.1.7",
+        "@michengai/dsh-im-connect": "^1.0.62",
+        "@michengai/dsh-pua": "^1.0.19",
         "deepseek-harness-hello-kitty-suite": "github:Angel2518975237/deepseek-harness-hello-kitty-suite#1b8cd7e74ae9bb5cc53b82d6ce55dc134d2cc818",
         "ds-bot": "github:QingJ01/DS-Bot-App#d6b187709b9a1045f63bfb77efff7ff546e39b36&path:ds-bot",
-        "dsh-pet": "0.4.9",
+        "dsh-pet": "0.4.14",
         "dsh-startup-screen": "github:6shenhonghong9/dsh-startup-screen",
-        "dshmarket": "^1.85.0",
-        "@michengai/dsh-codex-ui": "2.4.9",
-        "dsh-better-sidebar": "0.33.0"
+        "dshmarket": "^1.88.1",
+        "@michengai/dsh-codex-ui": "2.4.21",
+        "dsh-better-sidebar": "0.35.1"
       },
       "bundles": [
         "@deepseek-ai/dsh-base",
@@ -470,7 +480,8 @@
           "dshmarket@https://github.com/dsh-market/dsh-market.git": true,
           "dshmarket@https://codeload.github.com/QingJ01/DS-Bot-App/tar.gz/d6b187709b9a1045f63bfb77efff7ff546e39b36#path:ds-bot": true,
           "protobufjs@7.6.6": true,
-          "dshmarket@https://codeload.github.com/6shenhonghong9/dsh-startup-screen/tar.gz/8ec3132e69f0906b3ed2f7eb083b1035cd69c1d4": true
+          "dshmarket@https://codeload.github.com/6shenhonghong9/dsh-startup-screen/tar.gz/8ec3132e69f0906b3ed2f7eb083b1035cd69c1d4": true,
+          "dshmarket@https://codeload.github.com/Angel2518975237/deepseek-harness-hello-kitty-suite/tar.gz/1b8cd7e74ae9bb5cc53b82d6ce55dc134d2cc818": true
         },
         "minimumReleaseAgeExclude": [
           "dsh-pet@0.3.1",
@@ -483,7 +494,8 @@
           "dshmarket@1.69.0 || 1.73.5 || 1.73.11",
           "@michengai/dsh-automation@1.0.18 || 1.0.28",
           "@michengai/dsh-codex-ui@1.1.21 || 2.2.7",
-          "@michengai/dsh-im-connect@1.0.44"
+          "@michengai/dsh-im-connect@1.0.44",
+          "dshmarket@1.88.1"
         ]
       },
       "patch": [
@@ -581,6 +593,9 @@
     }
   },
   "skills": [
-    "tech-resume-coach"
+    "tech-resume-coach",
+    "apple-design",
+    "apple-design-web",
+    "ui-ux-pro-max"
   ]
 }

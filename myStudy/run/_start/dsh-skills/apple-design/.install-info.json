@@ -1,0 +1,12 @@
+{
+  "name": "apple-design",
+  "source": "https://github.com/dickwu/apple-design-skill.git",
+  "commit": "(depth-1 clone)",
+  "installed_at": "2026-12-04T02:02:12.065Z",
+  "installed_to": "C:\\Users\\A\\.dsh\\skills\\apple-design",
+  "source_repo": "C:\\Users\\A\\.dsh\\skills-src\\apple-design-skill",
+  "install_method": "git clone --depth 1 + robocopy (exclude .git)",
+  "contents": "SKILL.md (425 行) + references/hig/124 页 + cross-platform.md + code-audit.md + heritage.md + hig-lookup.md + scripts/pull-hig.mjs",
+  "verified": "node --check OK; SKILL.md 与 references/hig 双向引用一致; 无 doc:// 残留",
+  "update_hint": "cd %USERPROFILE%\\.dsh\\skills-src\\apple-design-skill; git pull; robocopy . %USERPROFILE%\\.dsh\\skills\\apple-design /E /XD .git"
+}

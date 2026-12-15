@@ -1,0 +1,13 @@
+{
+  "name": "ui-ux-pro-max",
+  "version": "2.15.0",
+  "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+  "commit": "9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f",
+  "commit_date": "2026-12-03",
+  "installed_at": "2026-12-03T07:21:43.996Z",
+  "installed_to": "C:\\Users\\A\\.dsh\\skills\\ui-ux-pro-max",
+  "install_method": "git clone --depth 1 + copy of .claude/skills/ui-ux-pro-max",
+  "entrypoint": "scripts/search.py",
+  "python": "3.13.5",
+  "update_hint": "git -C <clone> pull && copy .claude/skills/ui-ux-pro-max/* -> %USERPROFILE%\\.dsh\\skills\\ui-ux-pro-max  (或 npm i -g ui-ux-pro-max-cli && uipro update)"
+}
