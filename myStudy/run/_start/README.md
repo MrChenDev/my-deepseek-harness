@@ -30,7 +30,7 @@ cd /path/to/my-deepseek-harness
 ./myStudy/run/_start/pull-latest.sh
 ```
 
-在终端中运行时，脚本结束后按任意键关闭窗口；从非交互终端调用时会直接返回。
+在终端中运行本目录的 `.sh` 脚本时，结束后按任意键关闭窗口；从非交互终端调用时会直接返回。
 
 如果提示没有执行权限：
 
