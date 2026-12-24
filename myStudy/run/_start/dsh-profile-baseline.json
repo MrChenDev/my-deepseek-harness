@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T01:50:42.418Z",
-  "updatedBy": "DESKTOP-MM0RG6P",
+  "updatedAt": "2026-12-24T06:40:29.331Z",
+  "updatedBy": "chendevs-fedora",
   "globalPatch": [
     {
       "insert": [
@@ -31,31 +31,31 @@
         "@deepseek-ai/dsh-subagent-claude-code": "link:${DSH_REPO}/packages/subagent/subagent-claude-code",
         "@deepseek-ai/dsh-subagent-codex": "link:${DSH_REPO}/packages/subagent/subagent-codex",
         "@michengai/dsh-pua": "1.0.19",
-        "@michengai/dsh-skills-manager": "1.5.11",
+        "@michengai/dsh-skills-manager": "1.5.20",
         "deepseek-harness-wallet": "^0.3.13",
         "dsh-mobile-use": "1.4.43",
         "dsh-pet": "0.4.14",
-        "dsh-profile-stats": "2.4.22",
-        "dsh-whale-widget": "^0.4.2",
-        "dshmarket": "1.88.1",
+        "dsh-profile-stats": "2.4.23",
+        "dsh-whale-widget": "^0.4.3",
+        "dshmarket": "1.88.10",
         "@deepseek-ai/dsh-storage": "0.2.2-rc.1",
         "@deepseek-ai/dsh-storage-domain": "0.2.2-rc.1",
-        "@michengai/dsh-agency-agents": "1.4.8",
-        "@michengai/dsh-archive-manager": "1.8.2",
-        "@michengai/dsh-automation": "^1.1.7",
-        "@michengai/dsh-btw": "1.4.7",
-        "@michengai/dsh-code-review": "1.0.20",
-        "@michengai/dsh-codex-pet": "1.1.6",
-        "@michengai/dsh-codex-ui": "2.4.21",
-        "@michengai/dsh-im-connect": "1.0.62",
-        "@michengai/dsh-simplify": "1.0.17",
-        "@tencent-connect/dsh-qqbot": "^0.5.6",
+        "@michengai/dsh-agency-agents": "1.6.3",
+        "@michengai/dsh-archive-manager": "1.10.3",
+        "@michengai/dsh-automation": "1.2.1",
+        "@michengai/dsh-btw": "1.5.0",
+        "@michengai/dsh-code-review": "1.0.23",
+        "@michengai/dsh-codex-pet": "1.1.9",
+        "@michengai/dsh-codex-ui": "2.4.25",
+        "@michengai/dsh-im-connect": "1.0.67",
+        "@michengai/dsh-simplify": "1.0.20",
+        "@tencent-connect/dsh-qqbot": "0.5.6",
         "deepseek-harness-hello-kitty-suite": "github:Angel2518975237/deepseek-harness-hello-kitty-suite",
         "dsh-marktext": "0.1.18",
         "dsh-reading-collection": "github:zzh-github/dsh-plugin-sparknote",
         "dsh-startup-screen": "github:6shenhonghong9/dsh-startup-screen",
-        "dsh-better-sidebar": "0.35.1",
-        "dsh-island": "^0.6.5",
+        "dsh-better-sidebar": "0.36.0",
+        "dsh-island": "0.6.5",
         "dsh-purge-community": "https://github.com/kingcharleslzy-ai/dsh-purge/releases/download/v1.7.33/dsh-purge-community.tgz",
         "dsh-deepread": "1.0.1",
         "@model-go/dsh-modelgo-provider": "0.3.2"
@@ -184,7 +184,9 @@
           "@michengai/dsh-archive-manager@1.0.7 || 1.1.14 || 1.3.0 || 1.3.5 || 1.8.2",
           "dshmarket@1.69.0 || 1.70.1 || 1.73.5 || 1.73.15 || 1.73.16 || 1.88.1",
           "@michengai/dsh-agency-agents@1.2.14 || 1.2.27 || 1.2.31 || 1.3.1 || 1.4.1 || 1.4.8",
-          "dsh-better-sidebar@0.32.1 || 0.35.1"
+          "dsh-better-sidebar@0.32.1 || 0.35.1",
+          "dshmarket@1.69.0 || 1.70.1 || 1.73.5 || 1.73.15 || 1.73.16 || 1.88.1 || 1.88.10",
+          "@michengai/dsh-agency-agents@1.2.14 || 1.2.27 || 1.2.31 || 1.3.1 || 1.4.1 || 1.4.8 || 1.6.3"
         ],
         "overrides": {
           "@deepseek-ai/dsh-storage-domain": "0.2.2-rc.1",
@@ -432,6 +434,27 @@
             "default": "standard",
             "selectedDefault": "standard"
           }
+        },
+        {
+          "id": "web-deepseek-api",
+          "name": "@deepseek-ai/dsh-web-deepseek-api",
+          "config": {
+            "count": 50
+          }
+        },
+        {
+          "id": "ui-sidebar-documentpreview",
+          "name": "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+          "config": {
+            "newFilePreview": true
+          }
+        },
+        {
+          "id": "ui-cua",
+          "name": "@deepseek-ai/dsh-cua",
+          "config": {
+            "enabled": true
+          }
         }
       ]
     },
@@ -595,6 +618,7 @@
     "tech-resume-coach",
     "apple-design",
     "apple-design-web",
-    "ui-ux-pro-max"
+    "ui-ux-pro-max",
+    ".backup"
   ]
 }
