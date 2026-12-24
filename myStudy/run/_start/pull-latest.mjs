@@ -155,10 +155,24 @@ if (DRY_RUN) {
   process.exit(0)
 }
 
-console.log('[3/5] 把 dev 快进到 origin/dev…')
+console.log('[3/5] 同步 origin/dev 到本地 dev…')
 {
-  const merge = gitLive(['merge', '--ff-only', 'origin/dev'])
-  if (merge.status !== 0) console.log('  本地 dev 与 origin/dev 已分叉（通常是本机有未推送提交），跳过。')
+  const merge = gitLive(['merge', '--no-edit', 'origin/dev'])
+  if (merge.status !== 0) {
+    console.log('  无法同步 origin/dev，已停止后续合并和推送。')
+    if (hasMergeHead()) {
+      const unresolved = git(['diff', '--name-only', '--diff-filter=U']).stdout.split('\n').filter(Boolean)
+      if (unresolved.length > 0) {
+        console.log('  需要解决的冲突文件：')
+        for (const path of unresolved.slice(0, 20)) console.log(`    ${path}`)
+        if (unresolved.length > 20) console.log(`    ……（共 ${unresolved.length} 项，其余省略）`)
+      }
+      console.log('  解决冲突后执行 git add <文件> 和 git commit --no-edit；放弃合并执行 git merge --abort。')
+    } else {
+      console.log('  请检查上方 Git 错误，修复后重跑；不要强推。')
+    }
+    process.exit(1)
+  }
 }
 
 console.log('[4/5] 拉取上游并合并进 dev…')
@@ -259,7 +273,7 @@ if (NO_PUSH) {
   console.log('  已跳过本地 pre-push 类型检查（CI 会跑完整门禁）；想在本地先跑用 --verify。')
   const pushed = gitLive(['push', '--no-verify', 'origin', ...pushRefspecs])
   if (pushed.status !== 0) {
-    console.log('  推送失败：请检查网络或凭据，然后手动执行 git push origin dev。')
+    console.log('  推送失败：请检查上方 Git 输出；若提示 non-fast-forward，重跑脚本同步 origin/dev 后再推送，不要强推。')
     process.exit(1)
   }
   console.log('  已推送成功。')
@@ -272,7 +286,7 @@ if (NO_PUSH) {
     console.log('  pre-push 钩子环境不可用，改用 --no-verify 推送（CI 仍会跑完整检查）…')
     const fallback = gitLive(['push', '--no-verify', 'origin', ...pushRefspecs])
     if (fallback.status !== 0) {
-      console.log('  推送失败：请检查网络或凭据，然后手动执行 git push origin dev。')
+      console.log('  推送失败：请检查上方 Git 输出；若提示 non-fast-forward，重跑脚本同步 origin/dev 后再推送，不要强推。')
       process.exit(1)
     }
   }
