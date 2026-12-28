@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T13:54:20.499Z",
-  "updatedBy": "chendevs-fedora",
+  "updatedAt": "2026-12-28T01:43:14.828Z",
+  "updatedBy": "DESKTOP-MM0RG6P",
   "globalPatch": [
     {
       "insert": [
@@ -31,31 +31,31 @@
         "@deepseek-ai/dsh-subagent-claude-code": "link:${DSH_REPO}/packages/subagent/subagent-claude-code",
         "@deepseek-ai/dsh-subagent-codex": "link:${DSH_REPO}/packages/subagent/subagent-codex",
         "@michengai/dsh-pua": "1.0.24",
-        "@michengai/dsh-skills-manager": "1.5.27",
+        "@michengai/dsh-skills-manager": "1.5.28",
         "deepseek-harness-wallet": "^0.3.13",
         "dsh-mobile-use": "1.4.43",
         "dsh-pet": "0.4.14",
         "dsh-profile-stats": "2.4.24",
         "dsh-whale-widget": "^0.4.3",
-        "dshmarket": "1.89.0",
+        "dshmarket": "1.89.1",
         "@deepseek-ai/dsh-storage": "0.2.2-rc.1",
         "@deepseek-ai/dsh-storage-domain": "0.2.2-rc.1",
         "@michengai/dsh-agency-agents": "1.6.5",
         "@michengai/dsh-archive-manager": "1.12.1",
-        "@michengai/dsh-automation": "1.2.4",
+        "@michengai/dsh-automation": "^1.2.4",
         "@michengai/dsh-btw": "1.6.1",
         "@michengai/dsh-code-review": "1.0.25",
-        "@michengai/dsh-codex-pet": "1.1.10",
-        "@michengai/dsh-codex-ui": "2.4.26",
+        "@michengai/dsh-codex-pet": "1.1.11",
+        "@michengai/dsh-codex-ui": "2.4.27",
         "@michengai/dsh-im-connect": "1.0.70",
         "@michengai/dsh-simplify": "1.0.22",
-        "@tencent-connect/dsh-qqbot": "0.5.6",
+        "@tencent-connect/dsh-qqbot": "^0.5.6",
         "deepseek-harness-hello-kitty-suite": "github:Angel2518975237/deepseek-harness-hello-kitty-suite",
         "dsh-marktext": "0.1.20",
         "dsh-reading-collection": "github:zzh-github/dsh-plugin-sparknote",
         "dsh-startup-screen": "github:6shenhonghong9/dsh-startup-screen",
         "dsh-better-sidebar": "0.36.0",
-        "dsh-island": "0.6.6",
+        "dsh-island": "^0.6.6",
         "dsh-purge-community": "https://github.com/kingcharleslzy-ai/dsh-purge/releases/download/v1.7.33/dsh-purge-community.tgz",
         "dsh-deepread": "1.0.1",
         "@model-go/dsh-modelgo-provider": "0.14.0"
@@ -462,16 +462,16 @@
     },
     "desktop": {
       "dependencies": {
-        "@michengai/dsh-automation": "1.1.7",
-        "@michengai/dsh-im-connect": "^1.0.62",
-        "@michengai/dsh-pua": "^1.0.19",
+        "@michengai/dsh-automation": "1.2.4",
+        "@michengai/dsh-im-connect": "^1.0.70",
+        "@michengai/dsh-pua": "^1.0.24",
         "deepseek-harness-hello-kitty-suite": "github:Angel2518975237/deepseek-harness-hello-kitty-suite#1b8cd7e74ae9bb5cc53b82d6ce55dc134d2cc818",
         "ds-bot": "github:QingJ01/DS-Bot-App#d6b187709b9a1045f63bfb77efff7ff546e39b36&path:ds-bot",
         "dsh-pet": "0.4.14",
         "dsh-startup-screen": "github:6shenhonghong9/dsh-startup-screen",
-        "dshmarket": "^1.88.1",
-        "@michengai/dsh-codex-ui": "2.4.21",
-        "dsh-better-sidebar": "0.35.1"
+        "dshmarket": "^1.89.1",
+        "@michengai/dsh-codex-ui": "2.4.27",
+        "dsh-better-sidebar": "0.36.0"
       },
       "bundles": [
         "@deepseek-ai/dsh-base",
@@ -611,6 +611,178 @@
           "name": "dsh-better-sidebar",
           "config": {
             "agentOpenTools": true
+          }
+        },
+        {
+          "id": "llm-pi-ai",
+          "config": {
+            "providers": {
+              "xiaomi-token-plan-cn": {
+                "models": [
+                  {
+                    "id": "mimo-v2-pro",
+                    "name": "MiMo-V2-Pro",
+                    "contextWindow": 1048576,
+                    "maxTokens": 131072
+                  },
+                  {
+                    "id": "mimo-v2.5",
+                    "name": "MiMo-V2.5",
+                    "contextWindow": 1048576,
+                    "maxTokens": 131072
+                  },
+                  {
+                    "id": "mimo-v2.5-pro",
+                    "name": "MiMo-V2.5-Pro",
+                    "contextWindow": 1048576,
+                    "maxTokens": 131072
+                  }
+                ],
+                "apiKeyEnv": "XIAOMI_TOKEN_PLAN_CN_API_KEY"
+              },
+              "baomiao-oneapi": {
+                "api": "openai-completions",
+                "models": [
+                  {
+                    "id": "Mimo-V2.6-Flash (0.40x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "DeepSeek-V4.1-Flash 1017(1.20x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "DeepSeek-V4.1-Flash 1214(0.60x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "Deepseek-V4-Pro (3.60x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "GLM-5.3 (3.20x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "GLM-5.3-Flash (0.32x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "GLM-5.4 (3.20x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "Hy4 (2.4x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "Hy4-Flash (0.20x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "Kimi-K2.7 (2.60x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "Kimi-K3 (8.00x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "Kimi-K3.1-Pro (5.20x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "Mimo-V2.6-Pro (1.20x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "MiniMax-M3 (1.84x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "MiniMax-M3.1-Flash (1.84x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "MiniMax-M4 (2.00x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "Qwen3.8-Flash (0.52x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "Qwen3.8-Max (4.80x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  },
+                  {
+                    "id": "Qwen4-Max (4.00x)",
+                    "input": [
+                      "text",
+                      "image"
+                    ]
+                  }
+                ],
+                "displayName": "暴喵API",
+                "baseURL": "https://open-ai.baomiao.cn/v1",
+                "apiKeyEnv": "AI_MANAGER_DSH_BAOMIAO_ONEAPI",
+                "headers": {}
+              }
+            }
           }
         }
       ]
